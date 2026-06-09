@@ -1,0 +1,10 @@
+﻿build/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.recipe
+*.tlog
